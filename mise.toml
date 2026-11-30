@@ -1,5 +1,5 @@
 [tools]
-cargo-deny = "0.22.1"
+cargo-deny = "0.22.2"
 "github:EmbarkStudios/cargo-about" = "0.9.3"
 lefthook = "2.2.4"
 rust = "1.100.1"
